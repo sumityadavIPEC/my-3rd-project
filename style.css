@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+/* #main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    
+} */
+#nav {
+    height: 80px;
+    width: 100%;
+    background-color: rgb(59, 65, 67);
+
+}
+
+#nav h4 {
+    color: white;
+    text-decoration: none;
+    font-weight: lighter;
+
+}
+
+#nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+}
+
+#center {
+    height: 600px;
+    width: 100%;
+    background-color: black;
+    background-image: url(https://www.apple.com/v/iphone-17-pro/e/images/overview/welcome/hero_endframe__gb7f6nb06rau_xlarge_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+   background-size: 50%;
+
+
+}
+
+#center h1 {
+    padding-top: 25px;
+    color: white;
+    text-align: center;
+}
+
+#center h5 {
+    color: white;
+    text-align: center;
+}
+
+button {
+
+    background-color: rgb(7, 136, 222);
+    border-radius: 25px;
+    height: 30px;
+    width: 100px;
+    border: 2px solid black;
+    color: white;
+
+
+
+}
+
+#links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
